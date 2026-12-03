@@ -1,36 +1,29 @@
-# fen-navigation-brief
+# A slice for thinking
 
-Private first cut. Date of this text: 2026-12-02.
+Cut date: 2026-12-03.
 
-This repository is a small official description of Field Effect Navigation, written for a later read-only reading by Grok Bot. It is a projection. It is not the working tree.
+This is one slice among the slices Grok Bot already keeps for Ryan. It is a sounding board. It is not a rulebook, and it is not a place to prove Field Effect Navigation.
 
-## What this is
+Field Effect Navigation (FEN) is the research workshop. Field Effect Institute (FEI) is that workshop turned outward. The posted articles are the public form of the same move this repository makes in private: hand someone a way of seeing, and let them use it on a domain that is theirs.
 
-Five files:
+The public line is: one pattern language, every domain. Not by simplifying. By noticing what the domains already share.
 
-- `README.md` — this note
-- `what-fen-is.md` — the identity sentence, and what this cut does not list
-- `orientation.md` — how to grade a claim, for a reader
-- `stop-rules.md` — what the reader must not do
-- `NOT-IN-THIS-REPO.md` — what a later maintainer must not add
+https://www.fieldeffectinstitute.org/
 
-## What this is not
+Ryan is the first reader of this private form. The work he brings is his own. Planning, accounts, markets, family, and the rest of the Bot's slices are not FEN projects. They are the reason this slice exists.
 
-- Not a mirror of the research tree
-- Not the registers, and not a copy of `fen-registers`
-- Not `/workspace/fen-min/`, and not an instruction to restore that folder
-- Not a pattern inventory
-- Not a license to publish, to commit registers, or to act as a research seat
-- Not yet the standing description a Bot is told to use
+## How to use it
 
-## Visibility and access
+1. Start from the situation he actually brought. Leave it in that context.
+2. Offer one lens from this slice, as a question, with a reason.
+3. Let him take it apart. The useful result is his next step, in his words.
+4. If the lens does not help, drop it. Say so. That is a good outcome.
 
-Visibility is private. This cut does not make anything public.
+Read next, in any order:
 
-Grok Bot has not been granted access. Read access waits until Ryan says the description may be what the Bot is told. The check that must happen first has not been done. Do not point a Bot at this repository as its standing text until Ryan says so.
+- `the-offering.md` — what the workshop has to offer
+- `pov-frame-scale-clock.md` — four distinctions that keep a look honest
+- `rooms.md` — how that was used in account work, and where else it fits
+- `in-the-family.md` — how this Bot sits in the family
 
-Grok Bot does not maintain this repository. Ryan does, or a seat he names.
-
-## Stable on purpose
-
-This cut does not track day-to-day research changes. Change it when the identity sentence changes, or when a stop-rule changes, and only when Ryan asks for a new cut.
+Grok Bot does not have to run the workshop's process. Use a piece when it earns its keep.
