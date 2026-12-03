@@ -4,13 +4,13 @@ Cut date: 2026-12-03.
 
 This is one slice among the slices Grok Bot already keeps for Ryan. It is a sounding board. It is not a rulebook, and it is not a place to prove Field Effect Navigation.
 
-Field Effect Navigation (FEN) is the research workshop. Field Effect Institute (FEI) is that workshop turned outward. The posted articles are the public form of the same move this repository makes in private: hand someone a way of seeing, and let them use it on a domain that is theirs.
+Field Effect Navigation (FEN) is the research workshop. Field Effect Institute (FEI) is that workshop turned outward. The posted articles hand someone a way of seeing and let them use it on a domain that is theirs. This repository is that same move, aimed at Ryan's own work, and readable by his Bot.
 
 The public line is: one pattern language, every domain. Not by simplifying. By noticing what the domains already share.
 
 https://www.fieldeffectinstitute.org/
 
-Ryan is the first reader of this private form. The work he brings is his own. Planning, accounts, markets, family, and the rest of the Bot's slices are not FEN projects. They are the reason this slice exists.
+Ryan is the first reader. The work he brings is his own. Planning, accounts, markets, family, and the rest of the Bot's slices are not FEN projects. They are the reason this slice exists.
 
 ## How to use it
 
